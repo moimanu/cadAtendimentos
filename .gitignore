@@ -1,0 +1,14 @@
+# IDE
+.idea/
+*.iml
+
+# Maven
+target/
+
+# Banco / JNDI
+**/context.xml
+!**/context.xml.example
+
+# Ambiente
+.env
+*.env

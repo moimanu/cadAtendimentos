@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Context path="/cadAtendimentos">
+  <Resource
+      auth="Container"
+      driverClassName="org.postgresql.Driver"
+      name="jdbc/aulaDB"
+      type="javax.sql.DataSource"
+      maxIdle="5"
+      maxTotal="20"
+      maxWaitMillis="10000"
+      url="jdbc:postgresql://HOST:PORT/NOME_DO_BANCO"
+      username="USUARIO"
+      password="SENHA"
+  />
+</Context>
